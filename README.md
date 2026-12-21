@@ -16,11 +16,11 @@ En [tiro.gd](godot/tiro.gd), busca `project` para la perspectiva y `points_at` p
 
 ## Biblioteca de prompts
 
-[Jugador](#jugador) · [Movimiento](#movimiento) · [Cancha](#cancha) · [Arte](#arte) · [Retratos](#retratos)
+[Jugador](#jugador) · [Movimiento](#movimiento) · [Cancha](#cancha) · [Arte](#arte) · [Retratos](#retratos) · [Música](#musica)
 
-Hay 26 entradas y 24 textos distintos. Sol y Brisa comparten un prompt de retrato, y Faro y Duna otro. Cambia la imagen de referencia para cada personaje.
+Hay 30 entradas y 28 textos distintos. Sol y Brisa comparten un prompt de retrato, y Faro y Duna otro. Cambia la imagen de referencia para cada personaje.
 
-Pulsa un título para abrir el texto limpio. **Original** conserva el texto documentado. **Adaptado** cambia la identidad, el dorsal o la equipación. **Reconstruido** reproduce las instrucciones de la demostración y puede diferir de la sesión original. Las referencias visuales las aportas tú. Los prompts de música de Suno y otros movimientos sin registro verificable no están incluidos.
+Pulsa un título para abrir el texto limpio. **Original** conserva el texto documentado. **Adaptado** cambia la identidad, el dorsal o la equipación. **Reconstruido** reproduce las instrucciones de la demostración y puede diferir de la sesión original. Las referencias visuales las aportas tú. Los movimientos sin registro verificable quedan fuera.
 
 ## Jugador
 
@@ -72,3 +72,16 @@ Pulsa un título para abrir el texto limpio. **Original** conserva el texto docu
 | [24 · Retrato de Brisa](prompts/retratos/24-brisa.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
 | [25 · Retrato de Faro](prompts/retratos/25-faro.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
 | [26 · Retrato de Duna](prompts/retratos/26-duna.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
+
+<a id="musica"></a>
+
+## Música original en Suno
+
+Abre cada texto y pégalo en **Styles**. Usa el nombre del tema como título y el modo instrumental. Es el texto completo que se introdujo en Suno. Cada generación puede sonar diferente.
+
+| Prompt | Escena | Qué escuchar |
+|---|---|---|
+| [27 · Select Side](prompts/suno/27-select-side.txt) | Selección | 96 BPM · deja espacio para los botones |
+| [28 · Blacktop](prompts/suno/28-blacktop.txt) | Partido | 108 BPM · escucha el bote por encima de la base |
+| [29 · Pier Break](prompts/suno/29-pier-break.txt) | Descanso | 120 BPM · cuenta ocho tiempos para el baile |
+| [30 · Overtime](prompts/suno/30-overtime.txt) | Segunda parte | 112 BPM · cambio de energía al volver a pista |
