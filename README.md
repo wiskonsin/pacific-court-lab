@@ -2,9 +2,17 @@
 
 Material educativo de TechHalla. Aquí puedes copiar los prompts en inglés y experimentar con una parte del código de Pacific Court en Godot. El ejercicio es autónomo y usa fichas geométricas y cuatro personajes ficticios. El paquete incluye el laboratorio de tiro, sin las plantillas reales, la música ni el juego completo.
 
+## Bubba · 42
+
+[<img src="assets/Bubba42.png" width="300" alt="Bubba con el dorsal 42 sobre croma verde">](assets/Bubba42.png)
+
+[Descargar el PNG de Bubba](https://raw.githubusercontent.com/wiskonsin/pacific-court-lab/main/assets/Bubba42.png) · [Personalizar el personaje](prompts/jugador/01-bubba.txt)
+
+El PNG es un ejemplo estático creado con ChatGPT Images a partir de una pose de referencia. El prompt 01 está adaptado para empezar solo con texto. Si cambias el dorsal, actualízalo también en el prompt de agarre. En Godot, Bubba sigue representado por una ficha.
+
 ## Empieza aquí
 
-1. **Quiero animar un jugador.** Abre [Sol](prompts/jugador/01-sol.txt), crea el [balón](prompts/jugador/02-balon.txt) y combina ambas imágenes con [agarre](prompts/jugador/03-agarre.txt) en Nano Banana 3. Pasa el resultado a Kling 4.5 Preview con [bote breve](prompts/movimiento/04-bote-corto.txt). Las herramientas de generación pueden requerir créditos.
+1. **Quiero animar un jugador.** Descarga [Bubba42.png](assets/Bubba42.png) o crea tu propio personaje con [el prompt de Bubba](prompts/jugador/01-bubba.txt), crea el [balón](prompts/jugador/02-balon.txt) y combina ambas imágenes con [agarre](prompts/jugador/03-agarre.txt) en Nano Banana 3. Pasa el resultado a Kling 4.5 Preview con [bote breve](prompts/movimiento/04-bote-corto.txt). Las herramientas de generación pueden requerir créditos.
 2. **Quiero montar la pista.** Ve a [Cancha](#cancha). Aplica la textura sobre tu plano, proyecta las líneas y añade público, canasta y jugadores en capas. Si el aro tapa el balón demasiado pronto, separa el borde delantero.
 3. **Quiero probar el código.** En GitHub descarga Code → Download ZIP y descomprime. Importa [godot/project.godot](godot/project.godot) en Godot 4.4.1 y pulsa F5. Funciona sin modelos, claves ni descargas adicionales de recursos.
 
@@ -18,17 +26,17 @@ En [tiro.gd](godot/tiro.gd), busca `project` para la perspectiva y `points_at` p
 
 [Jugador](#jugador) · [Movimiento](#movimiento) · [Cancha](#cancha) · [Arte](#arte) · [Retratos](#retratos) · [Música](#musica)
 
-Hay 30 entradas y 28 textos distintos. Sol y Brisa comparten un prompt de retrato, y Faro y Duna otro. Cambia la imagen de referencia para cada personaje.
+Hay 30 entradas y 28 textos distintos. Bubba y Brisa comparten un prompt de retrato, y Faro y Duna otro. Cambia la imagen de referencia para cada personaje.
 
-Pulsa un título para abrir el texto limpio. **Original** conserva el texto documentado. **Adaptado** cambia la identidad, el dorsal o la equipación. **Reconstruido** reproduce las instrucciones de la demostración y puede diferir de la sesión original. Las referencias visuales las aportas tú. Los movimientos sin registro verificable quedan fuera.
+Pulsa un título para abrir el texto limpio. **Original** conserva el texto documentado. **Adaptado** cambia la identidad, el dorsal o la equipación. **Reconstruido** reproduce las instrucciones de la demostración y puede diferir de la sesión original. Bubba está incluido. Para el resto de referencias puedes usar tus propias imágenes. Los movimientos sin registro verificable quedan fuera.
 
 ## Jugador
 
 | Prompt | Versión | Uso |
 |---|---|---|
-| [01 · Sol sin balón](prompts/jugador/01-sol.txt) | Adaptado | Texto a imagen. Guarda el PNG entero, con ambos pies visibles. |
+| [01 · Bubba sin balón](prompts/jugador/01-bubba.txt) | Adaptado | Texto a imagen. Guarda el PNG entero, con ambos pies visibles. |
 | [02 · Balón común](prompts/jugador/02-balon.txt) | Original | Genera una vez y reutiliza en las poses. |
-| [03 · Agarre a dos manos](prompts/jugador/03-agarre.txt) | Adaptado | Imagen 1 = Sol. Imagen 2 = balón. Comprueba las manos y el apoyo. |
+| [03 · Agarre a dos manos](prompts/jugador/03-agarre.txt) | Adaptado | Imagen 1 = Bubba sin balón. Imagen 2 = balón recortado. Comprueba las manos y el apoyo. |
 | [15 · Brisa · cinta](prompts/jugador/15-brisa.txt) | Adaptado | Aporta tu propio personaje ficticio como referencia. |
 | [16 · Duna · pelo](prompts/jugador/16-duna.txt) | Adaptado | Aporta tu propio personaje ficticio como referencia. |
 | [17 · Faro · proporciones](prompts/jugador/17-faro.txt) | Adaptado | Aporta tu propio personaje ficticio como referencia. |
@@ -68,7 +76,7 @@ Pulsa un título para abrir el texto limpio. **Original** conserva el texto docu
 
 | Prompt | Versión | Uso |
 |---|---|---|
-| [23 · Retrato de Sol](prompts/retratos/23-sol.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
+| [23 · Retrato de Bubba](prompts/retratos/23-bubba.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
 | [24 · Retrato de Brisa](prompts/retratos/24-brisa.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
 | [25 · Retrato de Faro](prompts/retratos/25-faro.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
 | [26 · Retrato de Duna](prompts/retratos/26-duna.txt) | Original | 1:1 · 1k · Usa tu personaje como referencia. |
