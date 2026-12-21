@@ -1,0 +1,1 @@
+Use the wide possession pose as the first frame and the matching empty-handed stance as the last frame. Lock the camera and scale. Jump in place. Pass the ball under one leg, switch hands and finish with a dunk. Keep the green background. Keep the whole player in frame. Preserve the face, jersey number and pixel clusters.
